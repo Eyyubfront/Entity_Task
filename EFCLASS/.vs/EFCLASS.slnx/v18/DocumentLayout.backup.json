@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|c:\\users\\zengi2024\\source\\repos\\efclass\\efclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|solutionrelative:efclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|c:\\users\\zengi2024\\source\\repos\\efclass\\efclass\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|solutionrelative:efclass\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|c:\\users\\zengi2024\\source\\repos\\efclass\\efclass\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|solutionrelative:efclass\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|c:\\users\\zengi2024\\source\\repos\\efclass\\efclass\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|solutionrelative:efclass\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|c:\\users\\zengi2024\\source\\repos\\efclass\\efclass\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|solutionrelative:efclass\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|c:\\users\\zengi2024\\source\\repos\\efclass\\efclass\\migrations\\20251209124542_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|solutionrelative:efclass\\migrations\\20251209124542_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|c:\\users\\zengi2024\\source\\repos\\efclass\\efclass\\contacts_db\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDB76708-3D33-28F7-75D3-0BED1659CD8C}|EFCLASS\\EFCLASS.csproj|solutionrelative:efclass\\contacts_db\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251209124542_init.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Migrations\\20251209124542_init.cs",
+              "RelativeDocumentMoniker": "EFCLASS\\Migrations\\20251209124542_init.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Migrations\\20251209124542_init.cs",
+              "RelativeToolTip": "EFCLASS\\Migrations\\20251209124542_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:45:42.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\DAL\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "EFCLASS\\DAL\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\DAL\\AppDBContext.cs",
+              "RelativeToolTip": "EFCLASS\\DAL\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:22:28.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Contacts_Db\\Contact.cs",
+              "RelativeDocumentMoniker": "EFCLASS\\Contacts_Db\\Contact.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Contacts_Db\\Contact.cs",
+              "RelativeToolTip": "EFCLASS\\Contacts_Db\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:58:13.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "EFCLASS\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Models\\Teacher.cs",
+              "RelativeToolTip": "EFCLASS\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:53:32.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "EFCLASS\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Models\\Group.cs",
+              "RelativeToolTip": "EFCLASS\\Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:53:21.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "EFCLASS\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Models\\Student.cs",
+              "RelativeToolTip": "EFCLASS\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:52:59.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Program.cs",
+              "RelativeDocumentMoniker": "EFCLASS\\Program.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\source\\repos\\EFCLASS\\EFCLASS\\Program.cs",
+              "RelativeToolTip": "EFCLASS\\Program.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAAD0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:52:24.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
